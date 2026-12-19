@@ -58,9 +58,7 @@ Microsoft 365 · Intune · UniFi Networking · Smoothwall · Windows Server · L
 
 ## 📫 Get In Touch
 
-- 📧 connor@connorsdevelopment.xyz · connor@nodebyte.co.uk
-- 💬 Discord: **connor200024**
-- 📞 Phone: +44 7375 067410
+- 📧 connor@connorsdevelopment.co.uk
 - 🌐 [connorsdevelopment.co.uk](https://connorsdevelopment.co.uk/)
 
 <p align="center">
